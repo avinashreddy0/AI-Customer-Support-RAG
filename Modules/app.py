@@ -28,7 +28,7 @@ if question:
     with st.chat_message('user'):
         st.write(question)
 
-    st.session_state.messages.append({
+    st.session_state.message.append({
         'role':'user',
         'content':question
     })
